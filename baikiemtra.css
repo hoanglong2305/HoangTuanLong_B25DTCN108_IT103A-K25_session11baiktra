@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #C0392B;
+    display: flex;
+    justify-content: space-between;
+    color: #FFFFFF;
+    align-items: center;
+}
+
+header h1{
+    margin: 15px;
+    font-size: 28px;
+}
+
+nav a{
+    color: #FFFFFF;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+}
+
+body{
+    background-color: #FFFFFF;
+}
+
+.phongon{
+    width: 1000px;
+    height: 369.38px;
+    border: 1px solid #FFFFFF;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.gioithieu h2{
+    font-size: 37.7px;
+}
+
+.gioithieu p{
+    font-size: 15.4px;
+}
+
+.menu{
+    width: 1.100px;
+    height: 348px;
+    border: 1px solid #FFFFFF;
+}
+
+.menu h3{
+    color: #C0392B;
+    font-size: 24px;
+    margin: auto;
+}
+
+.box{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.food{
+    border: 1px solid #EEEEEE;
+    width: 300px;
+    height: 280px;
+    border-radius: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.food img{
+    width: 298px;
+    height: 180px;
+    object-fit: cover;
+}
+
+.food p{
+    color: #C0392B;
+}
+
+footer{
+    background-color: #2C2C2C;
+    height: 78px;
+    color: #FFFFFF;
+    font-size: 15.1px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
